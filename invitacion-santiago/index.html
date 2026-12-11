@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>Invitación de Grado | Santiago Ascuntar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="assets/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <!-- Pantalla inicial -->
+    <section class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-glow"></div>
+        <div class="welcome-content">
+            <div class="monogram" aria-hidden="true">SA</div>
+            <p class="eyebrow">UNA OCASIÓN ESPECIAL</p>
+            <h1>Estás cordialmente<br>invitado</h1>
+            <p class="welcome-description">Tenemos algo especial que compartir contigo</p>
+            <button id="openInvitation" class="button open-button">
+                <span class="music-icon" aria-hidden="true">♫</span> Abrir invitación
+            </button>
+        </div>
+    </section>
+
+    <main id="invitationContent" class="hidden">
+
+        <header class="hero-section">
+            <div class="frame reveal">
+                <svg class="cap" viewBox="0 0 64 48" aria-hidden="true">
+                    <path d="M32 4 62 17 32 30 2 17Z"/>
+                    <path d="M15 23v13c9 9 25 9 34 0V23"/>
+                    <path d="M54 20v17m-3 7 3-7 3 7"/>
+                </svg>
+                <p class="eyebrow">CELEBRANDO UN GRAN LOGRO</p>
+                <p class="hero-intro">Una nueva etapa comienza</p>
+                <h2 class="name">Santiago<span>Ascuntar</span></h2>
+                <div class="ornament"><i></i></div>
+                <p class="degree">INGENIERO DE SISTEMAS</p>
+                <p class="host-message">
+                    <strong>John Ascuntar y María Daza</strong> tienen el honor de
+                    invitarles a compartir la alegría de celebrar un logro que
+                    representa años de esfuerzo, dedicación y sueños cumplidos.
+                </p>
+            </div>
+        </header>
+
+        <section class="details-section">
+            <p class="eyebrow reveal">ACOMPÁÑANOS A CELEBRAR</p>
+            <h2 class="section-title reveal">Un día para recordar</h2>
+
+            <div class="countdown reveal hidden" id="countdown">
+                <div><b id="days">0</b><small>DÍAS</small></div>
+                <div><b id="hours">0</b><small>HORAS</small></div>
+                <div><b id="minutes">0</b><small>MIN</small></div>
+                <div><b id="seconds">0</b><small>SEG</small></div>
+            </div>
+
+            <div class="cards">
+                <div class="detail-card reveal"><span>FECHA</span><p id="dateText">Por confirmar</p></div>
+                <div class="detail-card reveal"><span>HORA</span><p id="timeText">Por confirmar</p></div>
+                <div class="detail-card reveal"><span>LUGAR</span><p id="placeText">Por confirmar</p></div>
+            </div>
+
+            <a class="button hidden" id="mapButton" target="_blank" rel="noopener">Ver ubicación</a>
+        </section>
+
+        <section class="message-section">
+            <p class="eyebrow reveal">UN MOMENTO ESPECIAL</p>
+            <h2 class="section-title reveal">Tu presencia lo hará inolvidable</h2>
+            <p class="reveal">Será un honor contar con tu compañía en esta celebración tan importante.</p>
+            <a class="button hidden" id="rsvpButton" target="_blank" rel="noopener">Confirmar asistencia</a>
+        </section>
+
+        <footer class="reveal">
+            <p>SANTIAGO ASCUNTAR</p>
+            <span>Un logro, muchos sueños por cumplir.</span>
+        </footer>
+    </main>
+
+    <button id="musicControl" class="music-control hidden" aria-label="Pausar música">♫</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
